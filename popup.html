@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Path Capture</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Path Capture</h1>
+
+        <div class="settings">
+            <label for="pattern">Path filter (wildcards * allowed)</label>
+            <div class="row">
+                <input id="pattern" type="text" placeholder="*details*" />
+                <button id="save">Save</button>
+            </div>
+            <p class="hint">Matches against <code>URL.pathname</code>. Default <code>*details*</code>.</p>
+        </div>
+
+        <div class="history">
+            <h2>Recent Saves</h2>
+            <ul id="history"></ul>
+            <button id="clear">Clear History</button>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
